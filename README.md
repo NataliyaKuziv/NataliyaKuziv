@@ -1,4 +1,10 @@
-## Hi there 👋
+# 👋 Hi, I’m Nataliya!
+
+I’m an aspiring Data Analyst and currently work in administration.
+
+After completing several data analytics courses, I built a portfolio of projects across different topics. In these projects, I clean and explore datasets, identify patterns, and present my findings through reports and interactive dashboards.
+
+My toolkit includes SQL, Python, Excel, Tableau, and Power BI.
 
 <!--
 **NataliyaKuziv/NataliyaKuziv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
